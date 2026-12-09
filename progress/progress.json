@@ -240,7 +240,8 @@
         "2026-12-09": [
             "dsa",
             "spring",
-            "core"
+            "core",
+            "setup"
         ]
     },
     "dsa_solved": [

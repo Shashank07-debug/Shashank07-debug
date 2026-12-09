@@ -1,299 +1,301 @@
 {
- "user": {
-  "name": "Shashank M N",
-  "handle": "Shashank07-debug",
-  "role": "Backend Engineer",
-  "email": "shashank07.dev@gmail.com",
-  "linkedin": "linkedin.com/in/shashank-m-n7",
-  "leetcode": "leetcode.com/u/Shashank-debug",
-  "location": "India",
-  "school": "MTech CSE, LPU"
- },
- "start": "2026-12-09",
- "end": "2027-02-28",
- "apps_start": "2026-12-12",
- "apps": 0,
- "weeks": [
-  {
-   "phase": "Spring Boot depth",
-   "focus": "Spring Boot internals, JPA N+1",
-   "dsa": "Arrays, hashing, two pointers",
-   "core": "DBMS 1-5",
-   "target": 12
-  },
-  {
-   "phase": "Spring Boot depth",
-   "focus": "Security refresher, API design",
-   "dsa": "Sliding window, stack, binary search",
-   "core": "DBMS 6-10",
-   "target": 12
-  },
-  {
-   "phase": "Spring Boot depth",
-   "focus": "Kafka, Resilience4J, observability",
-   "dsa": "Linked list, trees, BFS/DFS",
-   "core": "OS 1-5",
-   "target": 14
-  },
-  {
-   "phase": "Kubernetes and cloud",
-   "focus": "Kubernetes refresher, debugging drills",
-   "dsa": "Heaps, intervals, greedy",
-   "core": "OS 6-10",
-   "target": 12
-  },
-  {
-   "phase": "Kubernetes and cloud",
-   "focus": "Helm, HPA, AWS EKS, Terraform",
-   "dsa": "Graphs, union-find",
-   "core": "CN 1-5",
-   "target": 14
-  },
-  {
-   "phase": "FDE demo project",
-   "focus": "Demo project: build",
-   "dsa": "Backtracking, tries",
-   "core": "CN 6-10",
-   "target": 12
-  },
-  {
-   "phase": "FDE demo project",
-   "focus": "Demo project: runbook, README, video",
-   "dsa": "DP 1D and 2D",
-   "core": "LLD: patterns, connector",
-   "target": 12
-  },
-  {
-   "phase": "Interview sprint",
-   "focus": "Interview sprint 1",
-   "dsa": "DP revision, weak topics",
-   "core": "LLD: LRU/LFU, rate limiter",
-   "target": 12
-  },
-  {
-   "phase": "Interview sprint",
-   "focus": "Interview sprint 2",
-   "dsa": "Mixed timed sets",
-   "core": "LLD: notifications, key-value store",
-   "target": 12
-  },
-  {
-   "phase": "Interview sprint",
-   "focus": "Case and debugging rounds",
-   "dsa": "Mixed sets, one contest",
-   "core": "Oral revision",
-   "target": 12
-  },
-  {
-   "phase": "Interview sprint",
-   "focus": "Final rounds and revision",
-   "dsa": "Mock contests",
-   "core": "DBMS, OS, CN, LLD revision",
-   "target": 12
-  },
-  {
-   "phase": "Offers",
-   "focus": "Offers and follow-ups",
-   "dsa": "One problem a day",
-   "core": "20 min oral a day",
-   "target": 6
-  }
- ],
- "checkpoints": [
-  [
-   "2026-12-18",
-   "DBMS done"
-  ],
-  [
-   "2026-12-20",
-   "Resume rewritten, 25 applications"
-  ],
-  [
-   "2027-01-01",
-   "OS done"
-  ],
-  [
-   "2027-01-10",
-   "K8s drills, 64 DSA, 100+ applications"
-  ],
-  [
-   "2027-01-15",
-   "CN done"
-  ],
-  [
-   "2027-01-24",
-   "Demo live with README and video"
-  ],
-  [
-   "2027-02-05",
-   "LLD done"
-  ],
-  [
-   "2027-02-19",
-   "Oral mocks passed"
-  ],
-  [
-   "2027-02-21",
-   "Two final-round loops"
-  ]
- ],
- "days": {
-  "1": {
-   "title": "IoC and auto-configuration",
-   "blocks": [
-    [
-     "setup",
-     "Setup: fde-notes repo, mistakes sheet, Postgres, Initializr project"
+    "user": {
+        "name": "Shashank M N",
+        "handle": "Shashank07-debug",
+        "role": "Backend Engineer",
+        "email": "shashank07.dev@gmail.com",
+        "linkedin": "linkedin.com/in/shashank-m-n7",
+        "leetcode": "leetcode.com/u/Shashank-debug",
+        "location": "India",
+        "school": "MTech CSE, LPU"
+    },
+    "start": "2026-12-09",
+    "end": "2027-02-28",
+    "apps_start": "2026-12-12",
+    "apps": 0,
+    "weeks": [
+        {
+            "phase": "Spring Boot depth",
+            "focus": "Spring Boot internals, JPA N+1",
+            "dsa": "Arrays, hashing, two pointers",
+            "core": "DBMS 1-5",
+            "target": 12
+        },
+        {
+            "phase": "Spring Boot depth",
+            "focus": "Security refresher, API design",
+            "dsa": "Sliding window, stack, binary search",
+            "core": "DBMS 6-10",
+            "target": 12
+        },
+        {
+            "phase": "Spring Boot depth",
+            "focus": "Kafka, Resilience4J, observability",
+            "dsa": "Linked list, trees, BFS/DFS",
+            "core": "OS 1-5",
+            "target": 14
+        },
+        {
+            "phase": "Kubernetes and cloud",
+            "focus": "Kubernetes refresher, debugging drills",
+            "dsa": "Heaps, intervals, greedy",
+            "core": "OS 6-10",
+            "target": 12
+        },
+        {
+            "phase": "Kubernetes and cloud",
+            "focus": "Helm, HPA, AWS EKS, Terraform",
+            "dsa": "Graphs, union-find",
+            "core": "CN 1-5",
+            "target": 14
+        },
+        {
+            "phase": "FDE demo project",
+            "focus": "Demo project: build",
+            "dsa": "Backtracking, tries",
+            "core": "CN 6-10",
+            "target": 12
+        },
+        {
+            "phase": "FDE demo project",
+            "focus": "Demo project: runbook, README, video",
+            "dsa": "DP 1D and 2D",
+            "core": "LLD: patterns, connector",
+            "target": 12
+        },
+        {
+            "phase": "Interview sprint",
+            "focus": "Interview sprint 1",
+            "dsa": "DP revision, weak topics",
+            "core": "LLD: LRU/LFU, rate limiter",
+            "target": 12
+        },
+        {
+            "phase": "Interview sprint",
+            "focus": "Interview sprint 2",
+            "dsa": "Mixed timed sets",
+            "core": "LLD: notifications, key-value store",
+            "target": 12
+        },
+        {
+            "phase": "Interview sprint",
+            "focus": "Case and debugging rounds",
+            "dsa": "Mixed sets, one contest",
+            "core": "Oral revision",
+            "target": 12
+        },
+        {
+            "phase": "Interview sprint",
+            "focus": "Final rounds and revision",
+            "dsa": "Mock contests",
+            "core": "DBMS, OS, CN, LLD revision",
+            "target": 12
+        },
+        {
+            "phase": "Offers",
+            "focus": "Offers and follow-ups",
+            "dsa": "One problem a day",
+            "core": "20 min oral a day",
+            "target": 6
+        }
     ],
-    [
-     "dsa",
-     "DSA sprint 1, day 1: arrays (1.5 to 2 h)"
+    "checkpoints": [
+        [
+            "2026-12-18",
+            "DBMS done"
+        ],
+        [
+            "2026-12-20",
+            "Resume rewritten, 25 applications"
+        ],
+        [
+            "2027-01-01",
+            "OS done"
+        ],
+        [
+            "2027-01-10",
+            "K8s drills, 64 DSA, 100+ applications"
+        ],
+        [
+            "2027-01-15",
+            "CN done"
+        ],
+        [
+            "2027-01-24",
+            "Demo live with README and video"
+        ],
+        [
+            "2027-02-05",
+            "LLD done"
+        ],
+        [
+            "2027-02-19",
+            "Oral mocks passed"
+        ],
+        [
+            "2027-02-21",
+            "Two final-round loops"
+        ]
     ],
-    [
-     "spring",
-     "Spring Boot, 4 h: IoC, DI, auto-configuration"
+    "days": {
+        "1": {
+            "title": "IoC and auto-configuration",
+            "blocks": [
+                [
+                    "setup",
+                    "Setup: fde-notes repo, mistakes sheet, Postgres, Initializr project"
+                ],
+                [
+                    "dsa",
+                    "DSA sprint 1, day 1: arrays (1.5 to 2 h)"
+                ],
+                [
+                    "spring",
+                    "Spring Boot, 4 h: IoC, DI, auto-configuration"
+                ],
+                [
+                    "core",
+                    "DBMS, 1 to 2 h: keys, ER to tables"
+                ]
+            ]
+        },
+        "2": {
+            "title": "REST, validation, bean lifecycle",
+            "blocks": [
+                [
+                    "dsa",
+                    "DSA sprint 1, day 2 (1.5 to 2 h)"
+                ],
+                [
+                    "spring",
+                    "Spring Boot, 4 h: REST, validation, bean lifecycle"
+                ],
+                [
+                    "core",
+                    "DBMS 2: normal forms to BCNF"
+                ]
+            ]
+        },
+        "3": {
+            "title": "JPA and the N+1 problem",
+            "blocks": [
+                [
+                    "dsa",
+                    "DSA sprint 1, day 3 (1.5 to 2 h)"
+                ],
+                [
+                    "spring",
+                    "Spring Boot, 4 h: exception handling, JPA, N+1"
+                ],
+                [
+                    "core",
+                    "DBMS 3: joins, subqueries"
+                ],
+                [
+                    "extra",
+                    "Resume rewrite: FDE headline, summary, live links"
+                ]
+            ]
+        },
+        "4": {
+            "title": "Testing and first applications",
+            "blocks": [
+                [
+                    "dsa",
+                    "DSA sprint 1, day 4 (1.5 to 2 h)"
+                ],
+                [
+                    "spring",
+                    "Spring Boot, 4 h: Spring Data JPA, testing slices"
+                ],
+                [
+                    "core",
+                    "DBMS 4: window functions, CTEs"
+                ],
+                [
+                    "apps",
+                    "Start applying: 5 tailored applications"
+                ]
+            ]
+        },
+        "5": {
+            "title": "Build day: fix a real N+1",
+            "blocks": [
+                [
+                    "dsa",
+                    "DSA sprint 1, day 5 (1.5 to 2 h)"
+                ],
+                [
+                    "spring",
+                    "Spring Boot, 4 h: profiles, Actuator, fix a real N+1"
+                ],
+                [
+                    "core",
+                    "DBMS 5: indexes"
+                ]
+            ]
+        }
+    },
+    "done": {
+        "2026-12-09": [
+            "dsa",
+            "spring",
+            "core"
+        ]
+    },
+    "dsa_solved": [
+        {
+            "date": "2026-12-09",
+            "problem": "Move Zeroes"
+        },
+        {
+            "date": "2026-12-09",
+            "problem": "Remove Duplicates from Sorted Array"
+        },
+        {
+            "date": "2026-12-09",
+            "problem": "Missing Number"
+        },
+        {
+            "date": "2026-12-09",
+            "problem": "Majority Element"
+        },
+        {
+            "date": "2026-12-09",
+            "problem": "Maximum Subarray"
+        }
     ],
-    [
-     "core",
-     "DBMS, 1 to 2 h: keys, ER to tables"
-    ]
-   ]
-  },
-  "2": {
-   "title": "REST, validation, bean lifecycle",
-   "blocks": [
-    [
-     "dsa",
-     "DSA sprint 1, day 2 (1.5 to 2 h)"
+    "notes": {},
+    "sprint_end": "2027-01-06",
+    "tasks_per_day": 7,
+    "sprints": [
+        {
+            "n": 1,
+            "start": "2026-12-09",
+            "days": 7
+        },
+        {
+            "n": 2,
+            "start": "2026-12-16",
+            "days": 7
+        },
+        {
+            "n": 3,
+            "start": "2026-12-23",
+            "days": 7
+        },
+        {
+            "n": 4,
+            "start": "2026-12-30",
+            "days": 7
+        },
+        {
+            "n": 5,
+            "start": "2027-01-06",
+            "days": 1
+        }
     ],
-    [
-     "spring",
-     "Spring Boot, 4 h: REST, validation, bean lifecycle"
-    ],
-    [
-     "core",
-     "DBMS 2: normal forms to BCNF"
-    ]
-   ]
-  },
-  "3": {
-   "title": "JPA and the N+1 problem",
-   "blocks": [
-    [
-     "dsa",
-     "DSA sprint 1, day 3 (1.5 to 2 h)"
-    ],
-    [
-     "spring",
-     "Spring Boot, 4 h: exception handling, JPA, N+1"
-    ],
-    [
-     "core",
-     "DBMS 3: joins, subqueries"
-    ],
-    [
-     "extra",
-     "Resume rewrite: FDE headline, summary, live links"
-    ]
-   ]
-  },
-  "4": {
-   "title": "Testing and first applications",
-   "blocks": [
-    [
-     "dsa",
-     "DSA sprint 1, day 4 (1.5 to 2 h)"
-    ],
-    [
-     "spring",
-     "Spring Boot, 4 h: Spring Data JPA, testing slices"
-    ],
-    [
-     "core",
-     "DBMS 4: window functions, CTEs"
-    ],
-    [
-     "apps",
-     "Start applying: 5 tailored applications"
-    ]
-   ]
-  },
-  "5": {
-   "title": "Build day: fix a real N+1",
-   "blocks": [
-    [
-     "dsa",
-     "DSA sprint 1, day 5 (1.5 to 2 h)"
-    ],
-    [
-     "spring",
-     "Spring Boot, 4 h: profiles, Actuator, fix a real N+1"
-    ],
-    [
-     "core",
-     "DBMS 5: indexes"
-    ]
-   ]
-  }
- },
- "done": {
-  "2026-12-09": [
-   "dsa"
-  ]
- },
- "dsa_solved": [
-  {
-   "date": "2026-12-09",
-   "problem": "Move Zeroes"
-  },
-  {
-   "date": "2026-12-09",
-   "problem": "Remove Duplicates from Sorted Array"
-  },
-  {
-   "date": "2026-12-09",
-   "problem": "Missing Number"
-  },
-  {
-   "date": "2026-12-09",
-   "problem": "Majority Element"
-  },
-  {
-   "date": "2026-12-09",
-   "problem": "Maximum Subarray"
-  }
- ],
- "notes": {},
- "sprint_end": "2027-01-06",
- "tasks_per_day": 7,
- "sprints": [
-  {
-   "n": 1,
-   "start": "2026-12-09",
-   "days": 7
-  },
-  {
-   "n": 2,
-   "start": "2026-12-16",
-   "days": 7
-  },
-  {
-   "n": 3,
-   "start": "2026-12-23",
-   "days": 7
-  },
-  {
-   "n": 4,
-   "start": "2026-12-30",
-   "days": 7
-  },
-  {
-   "n": 5,
-   "start": "2027-01-06",
-   "days": 1
-  }
- ],
- "dsa_counts": {
-  "2026-12-09": 7
- }
+    "dsa_counts": {
+        "2026-12-09": 7
+    }
 }

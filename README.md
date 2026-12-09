@@ -4,7 +4,7 @@
 
 </div>
 
-<p align="center"><img src="about-life.svg?v=6798fac1" alt="Mission and weekly focus" width="100%"/></p>
+<p align="center"><img src="about-life.svg?v=026073ca" alt="Mission and weekly focus" width="100%"/></p>
 <p align="center"><img src="stack.svg?v=15f5786b" alt="Tech stack orbit" width="100%"/></p>
 <p align="center"><img src="id-dashboard.svg?v=ed01c46a" alt="ID badge and stats dashboard" width="100%"/></p>
 
@@ -12,15 +12,15 @@
 
 I am following an 82-day plan (Dec 9, 2026 to Feb 28, 2027) to land a forward deployed engineer role. Every day until the DSA sprints finish on Jan 6: 1.5 to 2 hours of DSA, 4 hours of Spring Boot, 1 to 2 hours of DBMS and core CS. Then Kubernetes debugging, one customer-style project and interviews. This board rebuilds itself from [`progress/progress.json`](progress/progress.json).
 
-<p align="center"><img src="tracker.svg?v=da6d845f" alt="Roadmap tracker" width="100%"/></p>
+<p align="center"><img src="tracker.svg?v=375e5862" alt="Roadmap tracker" width="100%"/></p>
 
 <details open>
-<summary><b>Today: IoC and auto-configuration</b> (1 of 4 blocks done)</summary>
+<summary><b>Today: IoC and auto-configuration</b> (3 of 4 blocks done)</summary>
 
 - [ ] Setup: fde-notes repo, mistakes sheet, Postgres, Initializr project
 - [x] DSA sprint 1, day 1: arrays (1.5 to 2 h)
-- [ ] Spring Boot, 4 h: IoC, DI, auto-configuration
-- [ ] DBMS, 1 to 2 h: keys, ER to tables
+- [x] Spring Boot, 4 h: IoC, DI, auto-configuration
+- [x] DBMS, 1 to 2 h: keys, ER to tables
 
 </details>
 

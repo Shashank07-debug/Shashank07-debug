@@ -1,0 +1,33 @@
+name: Rebuild tracker
+
+on:
+  push:
+    paths:
+      - "progress/progress.json"
+      - "scripts/**"
+      - "assets/**"
+  schedule: # 00:05 IST == 18:35 UTC, so the day counter rolls over daily
+    - cron: "35 18 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Build SVGs and README
+        run: python scripts/build.py
+      - name: Commit & Push
+        run: |
+          git config user.name github-actions
+          git config user.email github-actions@github.com
+          git add -A .
+          if git commit -m "tracker: rebuild"; then
+            git push
+          fi

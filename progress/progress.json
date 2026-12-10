@@ -242,6 +242,11 @@
             "spring",
             "core",
             "setup"
+        ],
+        "2026-12-10": [
+            "dsa",
+            "spring",
+            "core"
         ]
     },
     "dsa_solved": [
@@ -264,6 +269,26 @@
         {
             "date": "2026-12-09",
             "problem": "Maximum Subarray"
+        },
+        {
+            "date": "2026-12-10",
+            "problem": "Sort an array of 0s, 1s and 2s"
+        },
+        {
+            "date": "2026-12-10",
+            "problem": "Rearrange array elements by sign"
+        },
+        {
+            "date": "2026-12-10",
+            "problem": "Print the matrix in spiral order"
+        },
+        {
+            "date": "2026-12-10",
+            "problem": "Rotate matrix by 90 degrees"
+        },
+        {
+            "date": "2026-12-10",
+            "problem": "3 Sum"
         }
     ],
     "notes": {},

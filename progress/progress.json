@@ -251,7 +251,8 @@
         "2026-12-11": [
             "dsa",
             "spring",
-            "core"
+            "core",
+            "resume"
         ]
     },
     "dsa_solved": [

@@ -247,6 +247,11 @@
             "dsa",
             "spring",
             "core"
+        ],
+        "2026-12-11": [
+            "dsa",
+            "spring",
+            "core"
         ]
     },
     "dsa_solved": [
@@ -289,6 +294,30 @@
         {
             "date": "2026-12-10",
             "problem": "3 Sum"
+        },
+        {
+            "date": "2026-12-11",
+            "problem": "Trapping RainWater"
+        },
+        {
+            "date": "2026-12-11",
+            "problem": "Count Inversions"
+        },
+        {
+            "date": "2026-12-11",
+            "problem": "Reverse Pairs"
+        },
+        {
+            "date": "2026-12-11",
+            "problem": "2 Sum"
+        },
+        {
+            "date": "2026-12-11",
+            "problem": "Valid Anagrams"
+        },
+        {
+            "date": "2026-12-11",
+            "problem": "Sort Characters By Frequency"
         }
     ],
     "notes": {},
@@ -323,6 +352,7 @@
     ],
     "dsa_counts": {
         "2026-12-09": 7,
-        "2026-12-10": 5
+        "2026-12-10": 5,
+        "2026-12-11": 6
     }
 }

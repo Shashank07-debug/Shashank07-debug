@@ -4,7 +4,7 @@
 
 </div>
 
-<p align="center"><img src="about-life.svg?v=925f3705" alt="Mission and weekly focus" width="100%"/></p>
+<p align="center"><img src="about-life.svg?v=23fbf3eb" alt="Mission and weekly focus" width="100%"/></p>
 <p align="center"><img src="stack.svg?v=15f5786b" alt="Tech stack orbit" width="100%"/></p>
 <p align="center"><img src="id-dashboard.svg?v=1f4d6610" alt="ID badge and stats dashboard" width="100%"/></p>
 
@@ -12,15 +12,15 @@
 
 I am following an 82-day plan (Dec 9, 2026 to Feb 28, 2027) to land a forward deployed engineer role. Every day until the DSA sprints finish on Jan 6: 1.5 to 2 hours of DSA, 4 hours of Spring Boot, 1 to 2 hours of DBMS and core CS. Then Kubernetes debugging, one customer-style project and interviews. This board rebuilds itself from [`progress/progress.json`](progress/progress.json).
 
-<p align="center"><img src="tracker.svg?v=23b17286" alt="Roadmap tracker" width="100%"/></p>
+<p align="center"><img src="tracker.svg?v=3f2c27f6" alt="Roadmap tracker" width="100%"/></p>
 
 <details open>
-<summary><b>Today: JPA and the N+1 problem</b> (3 of 4 blocks done)</summary>
+<summary><b>Today: JPA and the N+1 problem</b> (4 of 4 blocks done)</summary>
 
 - [x] DSA sprint 1, day 3 (1.5 to 2 h)
 - [x] Spring Boot, 4 h: exception handling, JPA, N+1
 - [x] DBMS 3: joins, subqueries
-- [ ] Resume rewrite: FDE headline, summary, live links
+- [x] Resume rewrite: FDE headline, summary, live links
 
 </details>
 

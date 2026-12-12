@@ -253,6 +253,9 @@
             "spring",
             "core",
             "extra"
+        ],
+        "2026-12-12": [
+            "dsa"
         ]
     },
     "dsa_solved": [
@@ -319,6 +322,22 @@
         {
             "date": "2026-12-11",
             "problem": "Sort Characters By Frequency"
+        },
+        {
+            "date": "2026-12-12",
+            "problem": "Longest Consecutive Sequence in an Array"
+        },
+        {
+            "date": "2026-12-12",
+            "problem": "Longest subarray with sum K"
+        },
+        {
+            "date": "2026-12-12",
+            "problem": "Count subarrays with given sum"
+        },
+        {
+            "date": "2026-12-12",
+            "problem": "Binary Subarrays With Sum"
         }
     ],
     "notes": {},

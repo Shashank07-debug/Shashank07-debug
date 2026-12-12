@@ -255,7 +255,9 @@
             "extra"
         ],
         "2026-12-12": [
-            "dsa"
+            "dsa",
+            "spring",
+            "core"
         ]
     },
     "dsa_solved": [

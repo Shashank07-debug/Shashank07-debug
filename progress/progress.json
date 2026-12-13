@@ -264,6 +264,9 @@
             "dsa",
             "spring",
             "core"
+        ],
+        "2026-12-14": [
+            "dsa"
         ]
     },
     "dsa_solved": [
@@ -346,6 +349,50 @@
         {
             "date": "2026-12-12",
             "problem": "Binary Subarrays With Sum"
+        },
+        {
+            "date": "2026-12-13",
+            "problem": "Longest Substring Without Repeating Characters"
+        },
+        {
+            "date": "2026-12-13",
+            "problem": "Maximum Points You Can Obtain from Cards"
+        },
+        {
+            "date": "2026-12-13",
+            "problem": "Max Consecutive Ones III"
+        },
+        {
+            "date": "2026-12-13",
+            "problem": "Fruit Into Baskets"
+        },
+        {
+            "date": "2026-12-13",
+            "problem": "Longest Repeating Character Replacement"
+        },
+        {
+            "date": "2026-12-14",
+            "problem": "Longest Substring With At Most K Distinct Characters"
+        },
+        {
+            "date": "2026-12-14",
+            "problem": "Minimum Window Substring"
+        },
+        {
+            "date": "2026-12-14",
+            "problem": "Search X in a sorted array"
+        },
+        {
+            "date": "2026-12-14",
+            "problem": "Search insert position"
+        },
+        {
+            "date": "2026-12-14",
+            "problem": "First and last occurrence"
+        },
+        {
+            "date": "2026-12-14",
+            "problem": "Search in rotated sorted array I"
         }
     ],
     "notes": {},
@@ -383,6 +430,7 @@
         "2026-12-10": 5,
         "2026-12-11": 6,
         "2026-12-12": 4,
-        "2026-12-13": 5
+        "2026-12-13": 5,
+        "2026-12-14": 6
     }
 }

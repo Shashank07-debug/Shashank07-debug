@@ -266,7 +266,10 @@
             "core"
         ],
         "2026-12-14": [
-            "dsa"
+            "dsa",
+            "spring",
+            "core",
+            "apps"
         ]
     },
     "dsa_solved": [

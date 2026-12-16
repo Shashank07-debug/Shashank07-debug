@@ -4,22 +4,22 @@
 
 </div>
 
-<p align="center"><img src="about-life.svg?v=e38e41a0" alt="Mission and weekly focus" width="100%"/></p>
+<p align="center"><img src="about-life.svg?v=c6617d94" alt="Mission and weekly focus" width="100%"/></p>
 <p align="center"><img src="stack.svg?v=15f5786b" alt="Tech stack orbit" width="100%"/></p>
-<p align="center"><img src="id-dashboard.svg?v=caba6f74" alt="ID badge and stats dashboard" width="100%"/></p>
+<p align="center"><img src="id-dashboard.svg?v=3b007e13" alt="ID badge and stats dashboard" width="100%"/></p>
 
 ## The road to FDE, in public
 
 I am following an 82-day plan (Dec 9, 2026 to Feb 28, 2027) to land a forward deployed engineer role. Every day until the DSA sprints finish on Jan 6: 1.5 to 2 hours of DSA, 4 hours of Spring Boot, 1 to 2 hours of DBMS and core CS. Then Kubernetes debugging, one customer-style project and interviews. This board rebuilds itself from [`progress/progress.json`](progress/progress.json).
 
-<p align="center"><img src="tracker.svg?v=eb250913" alt="Roadmap tracker" width="100%"/></p>
+<p align="center"><img src="tracker.svg?v=0abb27dc" alt="Roadmap tracker" width="100%"/></p>
 
 <details open>
-<summary><b>Today: Security refresher, API design</b> (0 of 4 blocks done)</summary>
+<summary><b>Today: Security refresher, API design</b> (3 of 4 blocks done)</summary>
 
-- [ ] DSA sprint 2, day 8 (1.5 to 2 h)
-- [ ] Spring Boot, 4 h: Security refresher, API design
-- [ ] DBMS 6-10 (1 to 2 h)
+- [x] DSA sprint 2, day 8 (1.5 to 2 h)
+- [x] Spring Boot, 4 h: Security refresher, API design
+- [x] DBMS 6-10 (1 to 2 h)
 - [ ] Applications: 5 tailored
 
 </details>

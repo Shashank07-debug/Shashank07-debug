@@ -280,6 +280,11 @@
             "dsa",
             "spring",
             "core"
+        ],
+       "2026-12-19": [
+            "dsa",
+            "spring",
+            "core"
         ]
     },
     "dsa_solved": [

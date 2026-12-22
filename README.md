@@ -1,23 +1,23 @@
 <div align="center">
 
-<p align="center"><img src="hero.svg?v=22c91747" alt="Shashank M N, backend engineer" width="100%"/></p>
+<p align="center"><img src="hero.svg?v=c30af869" alt="Shashank M N, backend engineer" width="100%"/></p>
 
 </div>
 
-<p align="center"><img src="about-life.svg?v=1556fc6c" alt="Mission and weekly focus" width="100%"/></p>
+<p align="center"><img src="about-life.svg?v=daa17b42" alt="Mission and weekly focus" width="100%"/></p>
 <p align="center"><img src="stack.svg?v=15f5786b" alt="Tech stack orbit" width="100%"/></p>
-<p align="center"><img src="id-dashboard.svg?v=c0ddbf78" alt="ID badge and stats dashboard" width="100%"/></p>
+<p align="center"><img src="id-dashboard.svg?v=0a0cee1c" alt="ID badge and stats dashboard" width="100%"/></p>
 
 ## The road to FDE, in public
 
 I am following an 82-day plan (Dec 9, 2026 to Feb 28, 2027) to land a forward deployed engineer role. Every day until the DSA sprints finish on Jan 6: 1.5 to 2 hours of DSA, 4 hours of Spring Boot, 1 to 2 hours of DBMS and core CS. Then Kubernetes debugging, one customer-style project and interviews. This board rebuilds itself from [`progress/progress.json`](progress/progress.json).
 
-<p align="center"><img src="tracker.svg?v=a60f453f" alt="Roadmap tracker" width="100%"/></p>
+<p align="center"><img src="tracker.svg?v=cc2cb721" alt="Roadmap tracker" width="100%"/></p>
 
 <details open>
 <summary><b>Today: Kafka, Resilience4J, observability</b> (0 of 4 blocks done)</summary>
 
-- [ ] DSA sprint 2, day 13 (1.5 to 2 h)
+- [ ] DSA sprint 2, day 14 (1.5 to 2 h)
 - [ ] Spring Boot, 4 h: Kafka, Resilience4J, observability
 - [ ] OS 1-5 (1 to 2 h)
 - [ ] Applications: 5 tailored
